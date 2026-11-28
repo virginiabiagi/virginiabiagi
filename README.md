@@ -29,7 +29,7 @@
 
 Olá! Sou Virginia Biagi, estudante de Sistemas de Informação, interessada em tecnologia, inovação e desenvolvimento de soluções.
 
-Gosto de aprender coisas novas, explorar diferentes áreas da tecnologia e transformar ideias em projetos. Atualmente, tenho direcionado meus estudos para Análise de Dados e Gestão de Produtos (Product Owner), áreas nas quais tenho interesse em construir minha trajetória profissional.
+Gosto de aprender coisas novas, explorar diferentes áreas da tecnologia e transformar ideias em projetos. Atualmente, tenho direcionado meus estudos para Análise de Dados e PO (Product Owner), áreas nas quais tenho interesse em construir minha trajetória profissional.
 
 Neste perfil, compartilho projetos acadêmicos, experiências práticas e aprendizados desenvolvidos ao longo da minha jornada na tecnologia.
 
@@ -50,13 +50,55 @@ Fique à vontade para explorar meus repositórios, conhecer meus projetos e util
 
 ### ✿ FEATURED PROJECTS
 
-<a href="https://github.com/virginiabiagi/sistema_adocao">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=virginiabiagi&repo=sistema_adocao&theme=midnight-purple&hide_border=true" />
-</a>
 
-**CAPAEZ** — Projeto de tecnologia assistiva, vencedor do 1º lugar em hackathon.
+## 💜 FEATURED PROJECTS
 
-### ✧ GITHUB STATISTICS
+### 🌸 CAPAEZ — Comunicação sem Barreiras
+Projeto desenvolvido durante o 4º Hackathon da FAFRAM, conquistando o **1º lugar**.
+
+Solução tecnológica de comunicação alternativa e acessibilidade para a APAE, com recursos personalizados para atender às necessidades dos alunos.
+
+**Destaques:**
+- Comunicação alternativa e acessibilidade.
+- Perfis personalizados.
+- Recursos de apoio à comunicação.
+- Inclusão digital.
+
+---
+
+### 🐾 LarPet — Sistema de Adoção
+Sistema desenvolvido como projeto acadêmico para facilitar o gerenciamento de adoções de animais.
+
+**Tecnologias:**
+- Python
+- Flask
+- HTML
+- CSS
+- JavaScript
+- SQLite
+- SQLAlchemy
+
+**Funcionalidades:**
+- Cadastro e gerenciamento de adotantes.
+- Cadastro de animais.
+- Login de usuários.
+- Gerenciamento de adoções.
+
+---
+
+### 🚗 Frota+ — Gestão de Frotas
+Protótipo de aplicativo desenvolvido em equipe durante um hackathon de inovação tecnológica.
+
+A proposta busca melhorar o controle de frotas empresariais, conectando motoristas e administradores em um fluxo integrado de viagens.
+
+**Principais funcionalidades propostas:**
+- Controle de utilização dos veículos.
+- Acompanhamento de viagens.
+- Gestão de abastecimento.
+- Controle de manutenção.
+- Integração entre motoristas e administradores.
+
+**Categoria:** Protótipo UX/UI | Projeto em equipe.
 
 <img src="https://github-readme-stats.vercel.app/api?username=virginiabiagi&show_icons=true&theme=midnight-purple&hide_border=true" />
 
