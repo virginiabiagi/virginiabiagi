@@ -51,8 +51,6 @@ Fique à vontade para explorar meus repositórios, conhecer meus projetos e util
 ### ✿ FEATURED PROJECTS
 
 
-## 💜 FEATURED PROJECTS
-
 ### 🌸 CAPAEZ — Comunicação sem Barreiras
 Projeto desenvolvido durante o 4º Hackathon da FAFRAM, conquistando o **1º lugar**.
 
