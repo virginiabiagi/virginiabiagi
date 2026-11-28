@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:180B2B,50:7027B8,100:C06BCB&height=180&section=header&text=VIRGINIA%20OLIVEIRA&fontSize=43&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" />
 
@@ -46,21 +46,21 @@ Atualmente, direciono meus estudos para **Data Analytics e Product Management**,
 
 ### ✿ FEATURED PROJECTS
 
-<a href="https://github.com/virginiaoliveira-jpg/sistema_adocao">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=virginiaoliveira-jpg&repo=sistema_adocao&theme=midnight-purple&hide_border=true" />
+<a href="https://github.com/virginiabiagi/sistema_adocao">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=virginiabiagi&repo=sistema_adocao&theme=midnight-purple&hide_border=true" />
 </a>
 
 **CAPAEZ** — Projeto de tecnologia assistiva, vencedor do 1º lugar em hackathon.
 
 ### ✧ GITHUB STATISTICS
 
-<img src="https://github-readme-stats.vercel.app/api?username=virginiaoliveira-jpg&show_icons=true&theme=midnight-purple&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api?username=virginiabiagi&show_icons=true&theme=midnight-purple&hide_border=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=virginiaoliveira-jpg&layout=compact&theme=midnight-purple&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=virginiabiagi&layout=compact&theme=midnight-purple&hide_border=true" />
 
 ### ♡ CONNECT WITH ME
 
-<a href="https://github.com/virginiaoliveira-jpg">
+<a href="https://github.com/virginiabiagi">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
