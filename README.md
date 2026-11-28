@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:180B2B,50:7027B8,100:C06BCB&height=180&section=header&text=VIRGINIA%20OLIVEIRA&fontSize=43&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:180B2B,50:7027B8,100:C06BCB&height=180&section=header&text=VIRGINIA%20BIAGI&fontSize=43&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=1000&color=E6A8FF&center=true&vCenter=true&width=500&lines=SYSTEM+BOOTING...;WELCOME+TO+MY+DIGITAL+WORLD;DATA+ANALYST+IN+PROGRESS;FUTURE+PRODUCT+OWNER" />
 
@@ -27,9 +27,13 @@
 
 ### ♡ ABOUT ME
 
-Olá! Sou Virginia Oliveira, estudante de Sistemas de Informação, apaixonada por tecnologia, dados e inovação.
+Olá! Sou Virginia Biagi, estudante de Sistemas de Informação, interessada em tecnologia, inovação e desenvolvimento de soluções.
 
-Atualmente, direciono meus estudos para **Data Analytics e Product Management**, buscando transformar informações em decisões inteligentes e desenvolver soluções que gerem valor.
+Gosto de aprender coisas novas, explorar diferentes áreas da tecnologia e transformar ideias em projetos. Atualmente, tenho direcionado meus estudos para Análise de Dados e Gestão de Produtos (Product Owner), áreas nas quais tenho interesse em construir minha trajetória profissional.
+
+Neste perfil, compartilho projetos acadêmicos, experiências práticas e aprendizados desenvolvidos ao longo da minha jornada na tecnologia.
+
+Fique à vontade para explorar meus repositórios, conhecer meus projetos e utilizar os códigos disponíveis. Será um prazer compartilhar conhecimento e trocar experiências!
 
 ### ✧ TECH STACK
 
